@@ -1,5 +1,4 @@
 const { test, expect } = require('@playwright/test');
-const { faker } = require('@faker-js/faker');
 
 test('Add new employee in OrangeHRM', async ({ page }) => {
     // Launch URL
